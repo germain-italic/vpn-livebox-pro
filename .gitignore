@@ -1,0 +1,36 @@
+# Configuration files containing sensitive information
+config-dump/
+*.conf.bak
+*.secrets.bak
+
+# Environment variables with sensitive data
+.env
+
+# Generated configuration files (sensitive)
+etc/
+
+# Logs and temporary files
+*.log
+/tmp/
+.tmp/
+
+# System configuration dumps (legacy)
+ipsec.conf
+ipsec.secrets
+xl2tpd.conf
+options.l2tpd.client
+chap-secrets
+
+# PPP logs
+ppp-routing.log
+
+# Backup files
+*.backup
+*~
+
+# Vagrant files (contain personal paths and VM-specific data)
+.vagrant/
+*.vagrant
+
+# Local Claude instructions (contain personal info)
+CLAUDE.local.md

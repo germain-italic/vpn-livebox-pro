@@ -1,0 +1,14 @@
+[global]
+ ipsec saref = no
+force userspace = yes
+
+[lac livebox]
+lns = {{LIVEBOX_IP}}
+pppoptfile = /etc/ppp/options.l2tpd.client
+length bit = yes
+require authentication = no
+refuse pap = no
+refuse chap = no
+redial = yes
+redial timeout = 15
+max redials = 5

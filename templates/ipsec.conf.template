@@ -1,0 +1,22 @@
+# ipsec.conf - strongSwan IPsec configuration file
+
+config setup
+    charondebug="ike 2, knl 2, cfg 2, net 2, esp 2, dmn 2,  mgr 2"
+	# strictcrlpolicy=yes
+	# uniqueids = no
+
+conn livebox
+    keyexchange=ikev1
+    aggressive=no
+    ikelifetime=86400s
+    keylife=3600s
+    rekey=no
+    authby=secret
+    type=transport
+    left=%defaultroute
+    leftprotoport=17/1701
+    right={{LIVEBOX_IP}}
+    rightprotoport=17/1701
+    ike=aes128-sha1-modp1536
+    esp=aes128-sha1-modp1024
+    auto=add

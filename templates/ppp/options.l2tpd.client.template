@@ -1,0 +1,7 @@
+noauth
+name {{VPN_USERNAME}}
+password {{VPN_PASSWORD}}
+nodetach
+noipdefault
+ipcp-accept-local
+ipcp-accept-remote
