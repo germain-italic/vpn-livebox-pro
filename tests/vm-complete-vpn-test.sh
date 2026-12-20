@@ -12,6 +12,9 @@ echo "🚀 Test complet VPN - VM Vagrant"
 source tests/vm-load-env.sh
 load_vm_env
 
+# IP publique de sortie avant VPN (à définir dans .env)
+: "${VPN_SERVER_IP:?VPN_SERVER_IP non défini dans .env}"
+
 # Fonction pour obtenir l'IP publique
 get_public_ip() {
     curl -s --connect-timeout 10 ifconfig.me 2>/dev/null || echo "TIMEOUT"
